@@ -266,7 +266,7 @@ function Hero({ onNext, live }) {
 }
 
 /* ============ 01 MACRO ============ */
-function KpiCard({ label, total, y26, note, delay }) {
+function KpiCard({ label, total, y26, note, delay, sub = "desde a fundação" }) {
   return (
     <Item className="card">
       <CardBar delay={delay} />
@@ -274,7 +274,7 @@ function KpiCard({ label, total, y26, note, delay }) {
       <div style={{ fontSize: "clamp(32px, 3vw, 44px)", fontWeight: 800, marginTop: 10, lineHeight: 1 }}>
         <Counter to={total} />
       </div>
-      <div style={{ fontSize: 12, color: "var(--muted)", marginTop: 4 }}>desde a fundação</div>
+      <div style={{ fontSize: 12, color: "var(--muted)", marginTop: 4 }}>{sub}</div>
       <div style={{ height: 1, background: "var(--line)", margin: "14px 0 12px" }} />
       <div style={{ display: "flex", alignItems: "baseline", justifyContent: "space-between" }}>
         <span className="mono" style={{ fontSize: 11, color: "var(--blue-700)", letterSpacing: ".1em" }}>2026</span>
@@ -292,18 +292,19 @@ function Macro() {
         <SectionHead
           idx="01"
           label="Visão macro"
-          title={<>Quase 9 em cada 10 propostas nasceram <span className="grad-text">em 2026</span></>}
+          title={<>De {fmt(media25, 0)} para {fmt(media26, 0)} propostas por mês: <span className="grad-text">+{fmt(crescMedia, 0)}%</span> sobre 2025</>}
         >
           <div className="row">
-            <Pill kind="up">Média mensal +{fmt(crescMedia, 0)}% vs. 2025</Pill>
+            <Pill kind="up">{fmt(A.enviadas)} propostas criadas em 2026</Pill>
             <Pill kind="up">{fmt(share26, 1)}% do volume total em 2026</Pill>
           </div>
         </SectionHead>
 
-        <Stagger className="grid-4" style={{ marginBottom: 14, gridTemplateColumns: "repeat(3, 1fr)" }}>
+        <Stagger className="grid-4" style={{ marginBottom: 14 }}>
           <KpiCard label="Propostas enviadas" total={T.enviadas} y26={A.enviadas} note={`${fmt(share26, 0)}% do total`} delay={0.2} />
-          <KpiCard label="Proposta aceita · em onboarding" total={T.onboarding} y26={A.onboarding} note="da proposta aceita ao cartão entregue" delay={0.3} />
-          <KpiCard label="Clientes operantes" total={T.operantes} y26={A.operantes} note={`${fmt(A.convOperante, 1)}% das enviadas`} delay={0.4} />
+          <KpiCard label="Propostas aceitas" total={T.aceitas} y26={A.aceitas} note={`${fmt(A.convAceite, 1)}% de aceite · até operante`} delay={0.3} />
+          <KpiCard label="Ainda em onboarding" total={T.onboarding} y26={A.onboarding} note="propostas criadas em 2026" sub="hoje, entre aceite e cartão entregue" delay={0.4} />
+          <KpiCard label="Clientes operantes" total={T.operantes} y26={A.operantes} note={`${fmt(A.convOperante, 1)}% das enviadas`} delay={0.5} />
         </Stagger>
 
         <Stagger className="grid-2" style={{ gridTemplateColumns: "1.9fr 1fr" }}>
