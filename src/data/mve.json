@@ -1,0 +1,585 @@
+{
+ "total": {
+  "enviadas": 1052,
+  "aceitas": 637,
+  "onboarding": 177,
+  "operantes": 460,
+  "pendentes": 337,
+  "canceladas": 78,
+  "convAceite": 60.6,
+  "convOperante": 43.7,
+  "aceiteParaOperante": 72.2
+ },
+ "y2025": {
+  "enviadas": 117,
+  "aceitas": 72,
+  "onboarding": 8,
+  "operantes": 64,
+  "pendentes": 41,
+  "canceladas": 4,
+  "convAceite": 61.5,
+  "convOperante": 54.7,
+  "aceiteParaOperante": 88.9
+ },
+ "y2026": {
+  "enviadas": 935,
+  "aceitas": 565,
+  "onboarding": 169,
+  "operantes": 396,
+  "pendentes": 296,
+  "canceladas": 74,
+  "convAceite": 60.4,
+  "convOperante": 42.4,
+  "aceiteParaOperante": 70.1
+ },
+ "meses": {
+  "y2025": 4,
+  "y2026": 12
+ },
+ "funil2026": [
+  {
+   "etapa": "Enviadas",
+   "alcancou": 935,
+   "parados": 296
+  },
+  {
+   "etapa": "Aceitas",
+   "alcancou": 565,
+   "parados": 12
+  },
+  {
+   "etapa": "Cliente cadastrado",
+   "alcancou": 553,
+   "parados": 59
+  },
+  {
+   "etapa": "Colaboradores cadastrados",
+   "alcancou": 494,
+   "parados": 58
+  },
+  {
+   "etapa": "Cartões recebidos",
+   "alcancou": 436,
+   "parados": 6
+  },
+  {
+   "etapa": "Cartões entregues",
+   "alcancou": 430,
+   "parados": 34
+  },
+  {
+   "etapa": "Operante",
+   "alcancou": 396,
+   "parados": 396
+  }
+ ],
+ "funilTotal": [
+  {
+   "etapa": "Enviadas",
+   "alcancou": 1052,
+   "parados": 337
+  },
+  {
+   "etapa": "Aceitas",
+   "alcancou": 637,
+   "parados": 12
+  },
+  {
+   "etapa": "Cliente cadastrado",
+   "alcancou": 625,
+   "parados": 62
+  },
+  {
+   "etapa": "Colaboradores cadastrados",
+   "alcancou": 563,
+   "parados": 58
+  },
+  {
+   "etapa": "Cartões recebidos",
+   "alcancou": 505,
+   "parados": 8
+  },
+  {
+   "etapa": "Cartões entregues",
+   "alcancou": 497,
+   "parados": 37
+  },
+  {
+   "etapa": "Operante",
+   "alcancou": 460,
+   "parados": 460
+  }
+ ],
+ "mensal": [
+  {
+   "mes": "2025-09",
+   "enviadas": 4,
+   "aceitas": 0,
+   "operantes": 0,
+   "canceladas": 0
+  },
+  {
+   "mes": "2025-10",
+   "enviadas": 33,
+   "aceitas": 21,
+   "operantes": 20,
+   "canceladas": 0
+  },
+  {
+   "mes": "2025-11",
+   "enviadas": 46,
+   "aceitas": 35,
+   "operantes": 31,
+   "canceladas": 2
+  },
+  {
+   "mes": "2025-12",
+   "enviadas": 34,
+   "aceitas": 16,
+   "operantes": 13,
+   "canceladas": 2
+  },
+  {
+   "mes": "2026-01",
+   "enviadas": 48,
+   "aceitas": 22,
+   "operantes": 21,
+   "canceladas": 5
+  },
+  {
+   "mes": "2026-02",
+   "enviadas": 88,
+   "aceitas": 50,
+   "operantes": 37,
+   "canceladas": 5
+  },
+  {
+   "mes": "2026-03",
+   "enviadas": 87,
+   "aceitas": 52,
+   "operantes": 46,
+   "canceladas": 11
+  },
+  {
+   "mes": "2026-04",
+   "enviadas": 64,
+   "aceitas": 42,
+   "operantes": 30,
+   "canceladas": 4
+  },
+  {
+   "mes": "2026-05",
+   "enviadas": 72,
+   "aceitas": 52,
+   "operantes": 38,
+   "canceladas": 3
+  },
+  {
+   "mes": "2026-06",
+   "enviadas": 82,
+   "aceitas": 57,
+   "operantes": 51,
+   "canceladas": 4
+  },
+  {
+   "mes": "2026-07",
+   "enviadas": 72,
+   "aceitas": 41,
+   "operantes": 32,
+   "canceladas": 8
+  },
+  {
+   "mes": "2026-08",
+   "enviadas": 73,
+   "aceitas": 55,
+   "operantes": 44,
+   "canceladas": 4
+  },
+  {
+   "mes": "2026-09",
+   "enviadas": 87,
+   "aceitas": 53,
+   "operantes": 38,
+   "canceladas": 4
+  },
+  {
+   "mes": "2026-10",
+   "enviadas": 94,
+   "aceitas": 63,
+   "operantes": 37,
+   "canceladas": 7
+  },
+  {
+   "mes": "2026-11",
+   "enviadas": 140,
+   "aceitas": 70,
+   "operantes": 22,
+   "canceladas": 19
+  },
+  {
+   "mes": "2026-12",
+   "enviadas": 28,
+   "aceitas": 8,
+   "operantes": 0,
+   "canceladas": 0
+  }
+ ],
+ "aging": [
+  {
+   "faixa": "até 15 dias",
+   "n": 41
+  },
+  {
+   "faixa": "16–30 dias",
+   "n": 26
+  },
+  {
+   "faixa": "31–60 dias",
+   "n": 19
+  },
+  {
+   "faixa": "+60 dias",
+   "n": 90
+  }
+ ],
+ "agingPorEtapa": [
+  {
+   "etapa": "Proposta aceita",
+   "n": 12,
+   "mediana": 3,
+   "risco": 2
+  },
+  {
+   "etapa": "Cliente cadastrado",
+   "n": 62,
+   "mediana": 101,
+   "risco": 49
+  },
+  {
+   "etapa": "Colaborador Cadastrado",
+   "n": 58,
+   "mediana": 28,
+   "risco": 28
+  },
+  {
+   "etapa": "Recebido",
+   "n": 8,
+   "mediana": 189,
+   "risco": 6
+  },
+  {
+   "etapa": "Entregue",
+   "n": 37,
+   "mediana": 104,
+   "risco": 24
+  }
+ ],
+ "propostasParadas": {
+  "total": 337,
+  "mais30": 278,
+  "mais90": 221
+ },
+ "cancel": {
+  "total": 78,
+  "diasMedianos": 3.0,
+  "ate7": 43,
+  "comData": 59,
+  "comDesconto": 31
+ },
+ "tempos": [
+  {
+   "etapa": "Envio → Aceite",
+   "dias": 0.0
+  },
+  {
+   "etapa": "Aceite → Cadastro",
+   "dias": 0.7
+  },
+  {
+   "etapa": "Cadastro → Colaboradores",
+   "dias": 7.9
+  },
+  {
+   "etapa": "Colaboradores → Operante",
+   "dias": 23.0
+  },
+  {
+   "etapa": "Envio → Operante",
+   "dias": 36.0
+  }
+ ],
+ "assocTop": [
+  {
+   "ac": "AC MOGI GUAÇU",
+   "enviadas": 43,
+   "aceitas": 35,
+   "operantes": 25,
+   "canceladas": 3,
+   "e2025": 0,
+   "e2026": 43,
+   "o2026": 25,
+   "cidade": "Mogi Guaçu",
+   "conv": 58.1
+  },
+  {
+   "ac": "AC PIRACICABA",
+   "enviadas": 59,
+   "aceitas": 28,
+   "operantes": 23,
+   "canceladas": 5,
+   "e2025": 20,
+   "e2026": 39,
+   "o2026": 16,
+   "cidade": "Piracicaba",
+   "conv": 39.0
+  },
+  {
+   "ac": "AC ITATIBA",
+   "enviadas": 28,
+   "aceitas": 24,
+   "operantes": 22,
+   "canceladas": 0,
+   "e2025": 3,
+   "e2026": 25,
+   "o2026": 19,
+   "cidade": "Itatiba",
+   "conv": 78.6
+  },
+  {
+   "ac": "AC LIMEIRA",
+   "enviadas": 29,
+   "aceitas": 25,
+   "operantes": 17,
+   "canceladas": 1,
+   "e2025": 5,
+   "e2026": 24,
+   "o2026": 15,
+   "cidade": "Limeira",
+   "conv": 58.6
+  },
+  {
+   "ac": "AC BARIRI",
+   "enviadas": 24,
+   "aceitas": 17,
+   "operantes": 17,
+   "canceladas": 7,
+   "e2025": 0,
+   "e2026": 24,
+   "o2026": 17,
+   "cidade": "Bariri",
+   "conv": 70.8
+  },
+  {
+   "ac": "AC DRACENA",
+   "enviadas": 17,
+   "aceitas": 17,
+   "operantes": 16,
+   "canceladas": 0,
+   "e2025": 6,
+   "e2026": 11,
+   "o2026": 10,
+   "cidade": "Dracena",
+   "conv": 94.1
+  },
+  {
+   "ac": "AC SANTA CRUZ DO RIO PARDO",
+   "enviadas": 16,
+   "aceitas": 16,
+   "operantes": 14,
+   "canceladas": 0,
+   "e2025": 0,
+   "e2026": 16,
+   "o2026": 14,
+   "cidade": "Santa Cruz do Rio Pardo",
+   "conv": 87.5
+  },
+  {
+   "ac": "AC BATATAIS",
+   "enviadas": 27,
+   "aceitas": 19,
+   "operantes": 13,
+   "canceladas": 3,
+   "e2025": 4,
+   "e2026": 23,
+   "o2026": 10,
+   "cidade": "Batatais",
+   "conv": 48.1
+  },
+  {
+   "ac": "AC LEME",
+   "enviadas": 27,
+   "aceitas": 15,
+   "operantes": 13,
+   "canceladas": 5,
+   "e2025": 3,
+   "e2026": 24,
+   "o2026": 10,
+   "cidade": "Leme",
+   "conv": 48.1
+  },
+  {
+   "ac": "AC CAMPINAS",
+   "enviadas": 26,
+   "aceitas": 16,
+   "operantes": 12,
+   "canceladas": 3,
+   "e2025": 0,
+   "e2026": 26,
+   "o2026": 12,
+   "cidade": "Campinas",
+   "conv": 46.2
+  }
+ ],
+ "assocResumo": {
+  "total": 145,
+  "ativas2026": 141,
+  "ativas2025": 37,
+  "novas2026": 108,
+  "comOperante": 113,
+  "top10share": 39.0,
+  "semAssoc": {
+   "ac": "Sem associação",
+   "enviadas": 95,
+   "aceitas": 30,
+   "operantes": 19,
+   "canceladas": 5,
+   "e2025": 7,
+   "e2026": 88,
+   "o2026": 19,
+   "cidade": "São Paulo",
+   "conv": 20.0
+  },
+  "cidades": 201
+ },
+ "assocConvTop": [
+  {
+   "ac": "AC DRACENA",
+   "enviadas": 17,
+   "operantes": 16,
+   "conv": 94.1
+  },
+  {
+   "ac": "AC CARAGUATATUBA",
+   "enviadas": 11,
+   "operantes": 10,
+   "conv": 90.9
+  },
+  {
+   "ac": "AC SANTA CRUZ DO RIO PARDO",
+   "enviadas": 16,
+   "operantes": 14,
+   "conv": 87.5
+  },
+  {
+   "ac": "AC ITATIBA",
+   "enviadas": 28,
+   "operantes": 22,
+   "conv": 78.6
+  },
+  {
+   "ac": "AC BARIRI",
+   "enviadas": 24,
+   "operantes": 17,
+   "conv": 70.8
+  },
+  {
+   "ac": "AC PEDREIRA",
+   "enviadas": 13,
+   "operantes": 9,
+   "conv": 69.2
+  }
+ ],
+ "assocConvBottom": [
+  {
+   "ac": "AC MARÍLIA",
+   "enviadas": 23,
+   "operantes": 4,
+   "conv": 17.4
+  },
+  {
+   "ac": "AC SUMARÉ",
+   "enviadas": 10,
+   "operantes": 1,
+   "conv": 10.0
+  },
+  {
+   "ac": "AC JAÚ",
+   "enviadas": 13,
+   "operantes": 0,
+   "conv": 0.0
+  },
+  {
+   "ac": "AC OURINHOS",
+   "enviadas": 11,
+   "operantes": 0,
+   "conv": 0.0
+  }
+ ],
+ "produtos": [
+  {
+   "nome": "Alimentação",
+   "n": 764
+  },
+  {
+   "nome": "Refeição",
+   "n": 530
+  },
+  {
+   "nome": "Livre / Premiação",
+   "n": 512
+  },
+  {
+   "nome": "Mobilidade / Combustível",
+   "n": 190
+  },
+  {
+   "nome": "Saúde",
+   "n": 55
+  },
+  {
+   "nome": "Educação",
+   "n": 48
+  },
+  {
+   "nome": "Cultura",
+   "n": 45
+  }
+ ],
+ "contrato": [
+  {
+   "nome": "eba! Elo",
+   "n": 717
+  },
+  {
+   "nome": "eba! Elo + TotalPass",
+   "n": 291
+  },
+  {
+   "nome": "TotalPass",
+   "n": 42
+  }
+ ],
+ "descontos": [
+  {
+   "nome": "T1",
+   "n": 314
+  },
+  {
+   "nome": "T2",
+   "n": 13
+  },
+  {
+   "nome": "T3",
+   "n": 23
+  },
+  {
+   "nome": "T4",
+   "n": 10
+  },
+  {
+   "nome": "T5",
+   "n": 45
+  }
+ ],
+ "geradoEm": "2026-12-10"
+}
